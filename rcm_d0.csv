@@ -80,7 +80,7 @@ DICO,rcm,latitude,longitude,CONCELHO,DISTRITO
 0609,Reduzido,40.0915,-8.3309,Miranda do Corvo,COIMBRA
 0610,Reduzido,40.1775,-8.6803,Montemor-o-Velho,COIMBRA
 0611,Reduzido,40.36,-7.86,Oliveira do Hospital,COIMBRA
-0612,Reduzido,40.15,-7.93,Pampilhosa da Serra,COIMBRA
+0612,Moderado,40.15,-7.93,Pampilhosa da Serra,COIMBRA
 0613,Reduzido,40.27,-8.27,Penacova,COIMBRA
 0614,Reduzido,40.03,-8.39,Penela,COIMBRA
 0615,Reduzido,40.06,-8.61,Soure,COIMBRA
@@ -102,7 +102,7 @@ DICO,rcm,latitude,longitude,CONCELHO,DISTRITO
 0714,Reduzido,38.7747,-7.4204,Vila Viçosa,ÉVORA
 0801,Reduzido,37.0897,-8.2472,Albufeira,FARO
 0802,Reduzido,37.47,-7.48,Alcoutim,FARO
-0803,Reduzido,37.3169,-8.8028,Aljezur,FARO
+0803,Moderado,37.3169,-8.8028,Aljezur,FARO
 0804,Reduzido,37.2198,-7.4445,Castro Marim,FARO
 0805,Reduzido,37.0146,-7.9331,Faro,FARO
 0806,Reduzido,37.1352,-8.455,Lagoa,FARO
