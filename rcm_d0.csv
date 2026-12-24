@@ -111,9 +111,9 @@ DICO,rcm,latitude,longitude,CONCELHO,DISTRITO
 0809,Reduzido,37.32,-8.56,Monchique,FARO
 0810,Reduzido,37.03,-7.84,Olhão,FARO
 0811,Reduzido,37.15,-8.52,Portimão,FARO
-0812,Reduzido,37.15,-7.89,São Brás de Alportel,FARO
+0812,Moderado,37.15,-7.89,São Brás de Alportel,FARO
 0813,Reduzido,37.19,-8.44,Silves,FARO
-0814,Reduzido,37.13,-7.65,Tavira,FARO
+0814,Moderado,37.13,-7.65,Tavira,FARO
 0815,Reduzido,37.0828,-8.9103,Vila do Bispo,FARO
 0816,Reduzido,37.19,-7.42,Vila Real de Santo António,FARO
 0901,Reduzido,40.82,-7.54,Aguiar da Beira,GUARDA
@@ -200,11 +200,6 @@ DICO,rcm,latitude,longitude,CONCELHO,DISTRITO
 1403,Reduzido,39.21,-8.63,Almeirim,SANTARÉM
 1404,Reduzido,39.26,-8.59,Alpiarça,SANTARÉM
 1405,Reduzido,38.97,-8.81,Benavente,SANTARÉM
-1406,Reduzido,39.1612,-8.7923,Cartaxo,SANTARÉM
-1407,Reduzido,39.36,-8.48,Chamusca,SANTARÉM
-1408,Reduzido,39.4774,-8.3379,Constância,SANTARÉM
-1409,Reduzido,38.9608,-8.5274,Coruche,SANTARÉM
-1410,Reduzido,39.47,-8.47,Entroncamento,SANTARÉM
 1411,Reduzido,39.7,-8.28,Ferreira do Zêzere,SANTARÉM
 1412,Reduzido,39.4052,-8.4847,Golegã,SANTARÉM
 1413,Reduzido,39.5573,-7.9954,Mação,SANTARÉM
